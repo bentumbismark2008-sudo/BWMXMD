@@ -1,2 +1,0 @@
-# BWMXMD
-WhatsApp bot
